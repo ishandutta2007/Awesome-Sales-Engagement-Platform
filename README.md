@@ -20,35 +20,21 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 - [Disclaimer](#disclaimer)
 
 ## SaaS/Hosted Platforms
-- **[Outreach](https://www.outreach.io/)**  
-  Enterprise-leading sales engagement platform with advanced multi-channel sequencing, AI optimization, deep CRM integration, analytics, and admin controls for large outbound teams.
 
-- **[Salesloft](https://www.salesloft.com/)**  
-  Major sales engagement platform (now closely integrated with Clari) offering cadences, signal-based prioritization, conversation intelligence, and coaching features.
-
-- **[Gong](https://www.gong.io/)**  
-  Conversation intelligence and revenue platform with engagement capabilities (Gong Engage) that leverage call and email data for coaching and outreach.
-
-- **[Clari](https://www.clari.com/)**  
-  Revenue platform that incorporates sales engagement (including Groove) alongside forecasting and pipeline intelligence.
-
-- **[Apollo.io](https://www.apollo.io/)**  
-  Popular all-in-one sales intelligence and engagement platform combining a large contact database with sequencing, dialer, and email outreach tools.
-
-- **[Groove](https://www.groove.co/)**  
-  Salesforce-native sales engagement solution focused on cadences and activity automation inside the CRM (part of the broader Clari ecosystem).
-
-- **[Yesware](https://www.yesware.com/)**  
-  Inbox-centric sales engagement tool providing email tracking, templates, and sequencing primarily for Gmail and Outlook users.
-
-- **[Mixmax](https://www.mixmax.com/)**  
-  Gmail-native sales engagement platform with sequences, tracking, scheduling, and productivity features for individual sellers and teams.
-
-- **[Reply.io](https://reply.io/)**  
-  Multi-channel sales engagement and AI-assisted outreach platform supporting email, LinkedIn, calls, and autonomous SDR-style workflows.
-
-- **[Salesflare / Revenue.io / Orum / Klenty / SmartReach.io / Smartlead.ai / Saleshandy](https://)**  
-  Additional specialized or high-volume sales engagement, sequencing, dialer, and cold-email focused platforms serving SMB to mid-market teams.
+| Platform | Description | Pricing | Free Tier Limit |
+| :--- | :--- | :--- | :--- |
+| **[Outreach](https://www.outreach.io/)** | Enterprise-leading sales engagement platform with advanced multi-channel sequencing, AI optimization, deep CRM integration, analytics, and admin controls for large outbound teams. | ~$100/user/mo (estimated) | No free trial available |
+| **[Salesloft](https://www.salesloft.com/)** | Major sales engagement platform (now closely integrated with Clari) offering cadences, signal-based prioritization, conversation intelligence, and coaching features. | ~$125/user/mo (estimated) | No free trial available |
+| **[Gong](https://www.gong.io/)** | Conversation intelligence and revenue platform with engagement capabilities (Gong Engage) that leverage call and email data for coaching and outreach. | ~$1,200/user/yr (estimated) | No free trial available |
+| **[Clari](https://www.clari.com/)** | Revenue platform that incorporates sales engagement (including Groove) alongside forecasting and pipeline intelligence. | ~$1,200/user/yr (estimated) | No free trial available |
+| **[Apollo.io](https://www.apollo.io/)** | Popular all-in-one sales intelligence and engagement platform combining a large contact database with sequencing, dialer, and email outreach tools. | $49/user/mo | Free plan: 900 credits/yr, 2 sequences |
+| **[Groove](https://www.groove.co/)** | Salesforce-native sales engagement solution focused on cadences and activity automation inside the CRM (part of the broader Clari ecosystem). | ~$25/user/mo (estimated) | No free trial available |
+| **[Yesware](https://www.yesware.com/)** | Inbox-centric sales engagement tool providing email tracking, templates, and sequencing primarily for Gmail and Outlook users. | $15/user/mo | Free plan: 10 campaign recipients/mo |
+| **[Mixmax](https://www.mixmax.com/)** | Gmail-native sales engagement platform with sequences, tracking, scheduling, and productivity features for individual sellers and teams. | $29/user/mo | Free plan: 20 tracked emails/mo |
+| **[Reply.io](https://reply.io/)** | Multi-channel sales engagement and AI-assisted outreach platform supporting email, LinkedIn, calls, and autonomous SDR-style workflows. | $49/user/mo | 14-day free trial |
+| **[Salesflare](https://salesflare.com/)** | Specialized sales engagement and CRM platform serving SMB to mid-market teams. | $29/user/mo | 30-day free trial |
+| **[Klenty](https://www.klenty.com/)** | Sales engagement platform for high-volume outreach and multichannel sequencing. | $50/user/mo | 14-day free trial |
+| **[Smartlead.ai](https://smartlead.ai/)** | Cold-email focused platform with unlimited mailboxes and warmups. | $39/mo | 14-day free trial |
 
 ## Open-Source GitHub Projects
 - **[seqd](https://github.com/getbeton/seqd)**  
