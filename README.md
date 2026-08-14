@@ -1,6 +1,6 @@
 # Awesome-Sales-Engagement-Platform
 
-# Top Sales Engagement Platforms Ecosystem
+## Top Sales Engagement Platforms Ecosystem
 **Curated List of SaaS Products & Open-Source GitHub Projects**
 *Focused on Multi-Channel Sequencing, Outbound Automation, Email Cadences, Dialers, Conversation Intelligence & Revenue Workflows*
 **Last updated: August 2026**
